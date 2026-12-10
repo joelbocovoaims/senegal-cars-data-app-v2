@@ -1,0 +1,6 @@
+streamlit>=1.50
+pandas>=2.2,<3
+requests
+beautifulsoup4
+matplotlib
+seaborn
